@@ -11,18 +11,16 @@ Final-year B.Sc. Computer Science student focused on **Web Application Security 
 
 #### Core Stack & Tooling
 - **Security:** Burp Suite, Nmap, OWASP ZAP, ffuf, Postman, Linux CLI
-- **Languages & Dev:** Python, Java/Kotlin (Android), SQL, Bash, Git
-- **Practice & Programs:** PortSwigger Web Security Academy, HackTheBox, picoCTF, Intigriti VDPs
+- **Languages & Dev:** Python, C, SQL, Bash, Git
+- **Practice & Programs:** PortSwigger Web Security Academy, HackTheBox, picoCTF, VulnHub, Intigriti VDPs
 
 #### Featured Work
 - **[Web VAPT Sample Report & Writeups](#)** — Industry-format vulnerability assessment report (CVSS v3.1, PoCs, code-level remediation) and lab walkthroughs.
-- **[Python Recon CLI Tool](#)** — Async subdomain, security header, and exposed-endpoint scanner built with `aiohttp`.
-- **[VigilXEdge](#)** — Offline, air-gapped AI Network Operations Copilot designed for local environments.
 - **[EdgeAgriSense](#)** — Offline on-device AI Android application for crop disease diagnosis.
 
 ---
 
 #### Connect
-- **LinkedIn:** [linkedin.com/in/your-handle](https://linkedin.com/in/your-handle)
-- **Email:** your.email@example.com
+- **LinkedIn:** [linkedin.com/in/aditya-dongre-90b86b417/](https://www.linkedin.com/in/aditya-dongre-90b86b417/)
+- **Email:** adityadongre404@gmail.com
 - **HackTheBox / Intigriti:** [Your Profile Link](#)
