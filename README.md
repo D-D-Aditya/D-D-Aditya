@@ -19,7 +19,7 @@ Final-year B.Sc. Computer Science student focused on **Web Application Security 
 #### Featured Work
 - **[Web VAPT Sample Report & Writeups](#)** — Industry-format vulnerability assessment report (CVSS v3.1, PoCs, code-level remediation) and lab walkthroughs.
 - **[Samarthan-Gateway](https://github.com/D-D-Aditya/Samarthan-Gateway)** — Serverless donation management system (Firebase + Razorpay), including a self-conducted AppSec threat model & Firestore rules audit.
-- **[EdgeAgriSense](#)** — Offline on-device AI Android application for crop disease diagnosis.
+- **[EdgeAgriSense](https://github.com/D-D-Aditya/EdgeAgriSense)** — Offline on-device AI Android application for crop disease diagnosis.
 
 ---
 
