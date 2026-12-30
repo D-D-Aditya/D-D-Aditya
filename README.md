@@ -10,12 +10,15 @@ Final-year B.Sc. Computer Science student focused on **Web Application Security 
 - **Applied Software & AI:** Offline/air-gapped AI tooling and Android engineering
 
 #### Core Stack & Tooling
-- **Security:** Burp Suite, Nmap, OWASP ZAP, ffuf, Postman, Linux CLI
-- **Languages & Dev:** Python, C, SQL, Bash, Git
-- **Practice & Programs:** PortSwigger Web Security Academy, HackTheBox, picoCTF, VulnHub, Intigriti VDPs
+- **Security:** Burp Suite, Nmap, Wireshark, Metasploit, ffuf, Postman, Linux CLI
+- **Languages & Web:** Python, Bash, HTML/CSS/JavaScript (Basic)
+- **Databases & Infrastructure:** MySQL (Basic SQL), Firebase/Firestore, Git, Docker, VMware
+- **AI & LLM Workflows:** Context Engineering, Prompt Engineering (Structured Workflows & Edge AI)
+- **Labs & Platforms:** PortSwigger Web Security Academy, HackTheBox, VulnHub, Metasploitable, picoCTF, Intigriti VDPs
 
 #### Featured Work
 - **[Web VAPT Sample Report & Writeups](#)** — Industry-format vulnerability assessment report (CVSS v3.1, PoCs, code-level remediation) and lab walkthroughs.
+- **[Samarthan-Gateway](https://github.com/D-D-Aditya/Samarthan-Gateway)** — Serverless donation management system (Firebase + Razorpay) built for Animal Welfare Association Gondia, including a self-conducted AppSec threat model & Firestore rules audit.
 - **[EdgeAgriSense](#)** — Offline on-device AI Android application for crop disease diagnosis.
 
 ---
